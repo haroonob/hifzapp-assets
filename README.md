@@ -16,6 +16,11 @@ all stored **on your device**, no account required.
 
 ## ✨ Features
 
+- **Today — daily hifz workflow (Sabak / Sabqi / Manzil)** — the classic madrasa routine on one screen:
+  - **Sabak** — today's new lesson: set a portion, **recite with the voice listener**, mark it recited, or **declare it memorised** (it rolls into your revision).
+  - **Sabqi** — recent revision within your current Parah; switch Parah anytime.
+  - **Manzil** — older revision on a rotating cycle (set your own cycle length).
+  - Line estimates ("about N lines"), a daily streak, a **Revision only today** toggle, and **Free practice** with a diary of everything you've recited.
 - **Two authentic Mushaf page layouts** (selectable, download on demand):
   - **King Fahd 15-line (Madinah)** — Uthmani, per-page QCF glyph fonts.
   - **Taj Indo-Pak 16-line** — Indo-Pak Nastaʿleeq, with surah headers & ruku-aware layout.
@@ -47,13 +52,17 @@ On your phone, open the link, allow "install from unknown sources", and install.
 
 ## 📸 Screenshots
 
-| Dashboard | Surah list | Reader |
+| Today — Sabak/Sabqi/Manzil | Set portion | Dashboard |
 |:--:|:--:|:--:|
-| ![](media/screenshots/01-dashboard.png) | ![](media/screenshots/02-surah-list.png) | ![](media/screenshots/03-reader.png) |
+| ![](media/screenshots/11-today-sabak.png) | ![](media/screenshots/12-portion-picker.png) | ![](media/screenshots/01-dashboard.png) |
 
-| King Fahd 15-line | Taj Indo-Pak 16-line | Memorize modes |
+| Surah list | Reader | Memorize modes |
 |:--:|:--:|:--:|
-| ![](media/screenshots/04-mushaf-kingfahd.png) | ![](media/screenshots/05-mushaf-taj.png) | ![](media/screenshots/08-memorize-modes.png) |
+| ![](media/screenshots/02-surah-list.png) | ![](media/screenshots/03-reader.png) | ![](media/screenshots/08-memorize-modes.png) |
+
+| King Fahd 15-line | Taj Indo-Pak 16-line | Settings & About |
+|:--:|:--:|:--:|
+| ![](media/screenshots/04-mushaf-kingfahd.png) | ![](media/screenshots/05-mushaf-taj.png) | ![](media/screenshots/10-settings-about.png) |
 
 | Hifz mode — ayahs hidden | Hifz mode — tap to reveal | Stats |
 |:--:|:--:|:--:|
