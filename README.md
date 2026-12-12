@@ -19,8 +19,9 @@ all stored **on your device**, no account required.
 - **Two authentic Mushaf page layouts** (selectable, download on demand):
   - **King Fahd 15-line (Madinah)** — Uthmani, per-page QCF glyph fonts.
   - **Taj Indo-Pak 16-line** — Indo-Pak Nastaʿleeq, with surah headers & ruku-aware layout.
-- **Hifz mode on the Mushaf page** — hides the ayahs in place while keeping the exact
-  page layout; tap any line (or recite) to reveal it. Memorize by the page, as in a real Mushaf.
+- **Nazra & Hifz on the same Mushaf page** — one switch on the page: **Nazra**
+  shows the text to read along; **Hifz** hides the ayahs in place while keeping the
+  exact page layout — tap any line (or recite) to reveal it. Memorize by the page, as in a real Mushaf.
 - **Three recite modes** — **Test** (hidden words, reveal to check), **Hifz**
   (recite from memory, reveals as you go), **Nazra** (read along with mistake tracking).
 - **Voice recite-along** — follows your recitation word-by-word (Tarteel-style).
@@ -79,5 +80,11 @@ The app has no account system and collects no personal data. Quran text, audio a
 Mushaf data are fetched from public sources and cached locally.
 
 ---
+
+## 📄 License
+
+Open-source and free, under the [MIT License](LICENSE). Bundled Quran text, audio,
+fonts and Mushaf layout data are third-party content and retain their own terms —
+see the LICENSE file.
 
 <p align="center"><sub>Powered by <a href="https://codenexr.com/">Codenexr</a></sub></p>
